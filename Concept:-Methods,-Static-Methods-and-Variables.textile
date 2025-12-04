@@ -8,20 +8,20 @@ Static methods don’t take self or class as first argument; they cannot directl
 
 Class methods (in languages that support them) receive the class as first argument (often named cls), so they can modify class-level state or provide alternative constructors. 
 
-#Example Code (Python):
-#
-#    class MathUtils:
-#    @staticmethod
-#
- #   def add(a, b):
-#
- #       return a + b
-#
-#    @classmethod
-#    def description(cls):
-#        return f"This is {cls.__name__}, provides math utilities."
-#
-#    print(MathUtils.add(5, 7))               # 12
-#    print(MathUtils.description())           # This is MathUtils, provides math utilities.
+Example Code (Python):
+
+    class MathUtils:
+    @staticmethod
+
+    def add(a, b):
+# ## # 
+        return a + b
+
+    @classmethod
+    def description(cls):
+        return f"This is {cls.__name__}, provides math utilities."
+
+    print(MathUtils.add(5, 7))               # 12
+    print(MathUtils.description())           # This is MathUtils, provides math utilities.
 
 [Evision Technoserve](https://www.evisiontechnoserve.com/tutorials/python/oop-fundamentals?utm_source=chatgpt.com)
