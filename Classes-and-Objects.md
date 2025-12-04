@@ -1,4 +1,4 @@
-#Classes and Objects
+# Classes and Objects
 
 Definition: A Class is a blueprint or template that defines a set of attributes (data) and methods (behavior) for objects.  
 
@@ -33,7 +33,7 @@ print(dog2.name, dog2.age, dog2.species)  # Charlie 5 Canine
 
 https://www.geeksforgeeks.org/python/python-oops-concepts
 
-#Concept: Instance Variables, Class Variables (Member Variables)
+# Concept: Instance Variables, Class Variables (Member Variables)
 
 Definition: Instance Variables: Attributes belonging to a specific object instance. Each object has its own copy. 
 
