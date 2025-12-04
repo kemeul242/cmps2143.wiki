@@ -10,7 +10,7 @@ Each object has its own copy of instance attributes, so different objects can ha
 Objects can interact by calling methods on each other (message passing or method invocation). 
 
 Example Code in Python:
-
+```
 class Dog:
     species = "Canine"   # class attribute (shared by all instances)
 
@@ -27,5 +27,6 @@ dog2 = Dog("Charlie", 5)
 
 print(dog1.name, dog1.age, dog1.species)  # Buddy 3 Canine
 print(dog2.name, dog2.age, dog2.species)  # Charlie 5 Canine
+```
 
 https://www.geeksforgeeks.org/python/python-oops-concepts
