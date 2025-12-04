@@ -1,4 +1,4 @@
-Definition: A Class is a blueprint or template that defines a set of attributes (data) and methods (behavior) for objects. 
+Definition: A Class is a blueprint or template that defines a set of attributes (data) and methods (behavior) for objects. https://www.geeksforgeeks.org/python/python-oops-concepts 
 
 Object (Instance): A concrete instantiation of a class; it has its own identity, its own “state” (attribute values), and the behaviors defined by its class. 
 
