@@ -1,9 +1,9 @@
 # Classes and Objects
 
-**Definition: **
+**Definition:**
 A Class is a blueprint or template that defines a set of attributes (data) and methods (behavior) for objects.  
 
-**Object (Instance): **
+**Object (Instance):**
 A concrete instantiation of a class; it has its own identity, its own “state” (attribute values), and the behaviors defined by its class. 
 
 **Key Points / Features:**
@@ -36,12 +36,12 @@ https://www.geeksforgeeks.org/python/python-oops-concepts
 
 # Concept: Instance Variables, Class Variables (Member Variables)
 
-**Definition: **
+**Definition:**
 Instance Variables: Attributes belonging to a specific object instance. Each object has its own copy. 
 
 Class Variables: Attributes defined at the class level, shared across all instances of the class. 
 
-**Key Points / Features: **
+**Key Points / Features:**
 Instance variables let each object maintain its own state independently of others. 
 
 Class variables allow shared data or settings among all instances (e.g. a counter of total instances, or a shared constant). 
@@ -58,7 +58,7 @@ https://www.geeksforgeeks.org/python/python-oops-concepts
 **Definition:** 
 Instance Methods: Functions defined in a class that operate on a particular instance (typically use self to access instance data).
 
-**Class Methods / Static Methods: **
+**Class Methods / Static Methods:**
 Methods that operate at class level (class methods) or independent of any particular instance (static methods), often used for utilities or functionality related to the class but not to any one object. 
 
 **Key Points / Features:** 
@@ -88,7 +88,7 @@ Class methods (in languages that support them) receive the class as first argume
 
 # Concept: Constructors and Destructors
 
-**Definition: **
+**Definition:**
 Constructor: A special method invoked when a new object is created; responsible for initializing instance variables (setting initial state).
 
 Destructor: A method (in languages that support it) invoked when an object is destroyed or goes out of scope — used to clean up resources, if necessary.
@@ -117,7 +117,7 @@ https://www.geeksforgeeks.org/cpp/difference-between-constructor-and-destructor-
 **Definition**: 
 The bundling of data (attributes) and the methods that operate on that data into a single unit (class), and restricting access to some of the object’s components. Often realized via access modifiers (like public, private, protected) or conventions. 
 
-**Key Points / Features**: 
+**Key Points / Features:**
 Encapsulation helps hide internal state and implementation details from outside code — external code interacts with objects only through a defined public interface (methods). 
 
 Promotes data integrity and reduces unintended interference — internal representation can change without breaking external code as long as interface stays same. 
