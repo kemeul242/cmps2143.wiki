@@ -14,11 +14,9 @@ class MathUtils:
     @staticmethod
     def add(a, b):
         return a + b
-
     @classmethod
     def description(cls):
         return f"This is {cls.__name__}, provides math utilities."
-
 print(MathUtils.add(5, 7))               # 12
 print(MathUtils.description())           # This is MathUtils, provides math utilities.
 
