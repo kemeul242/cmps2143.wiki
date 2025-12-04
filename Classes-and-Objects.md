@@ -1,3 +1,5 @@
+#Classes and Objects
+
 Definition: A Class is a blueprint or template that defines a set of attributes (data) and methods (behavior) for objects.  
 
 Object (Instance): A concrete instantiation of a class; it has its own identity, its own “state” (attribute values), and the behaviors defined by its class. 
@@ -29,4 +31,21 @@ print(dog1.name, dog1.age, dog1.species)  # Buddy 3 Canine
 print(dog2.name, dog2.age, dog2.species)  # Charlie 5 Canine
 ```
 
+https://www.geeksforgeeks.org/python/python-oops-concepts
+
+#Concept: Instance Variables, Class Variables (Member Variables)
+
+Definition: Instance Variables: Attributes belonging to a specific object instance. Each object has its own copy. 
+
+Class Variables: Attributes defined at the class level, shared across all instances of the class. 
+
+Key Points / Features: Instance variables let each object maintain its own state independently of others. 
+
+Class variables allow shared data or settings among all instances (e.g. a counter of total instances, or a shared constant). 
+
+Accessing: Instance variables are accessed via object (e.g. dog1.name), class variables via class name or object (e.g. Dog.species or dog1.species). 
+
+Changing class variable affects all instances (unless overridden). 
+
+[GeeksforGeeks](https://www.geeksforgeeks.org/python-oops-concepts/?utm_source=chatgpt.com)
 https://www.geeksforgeeks.org/python/python-oops-concepts
