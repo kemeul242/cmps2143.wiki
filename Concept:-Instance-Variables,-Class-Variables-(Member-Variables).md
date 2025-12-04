@@ -7,7 +7,8 @@ Key Points / Features: Instance variables let each object maintain its own state
 Class variables allow shared data or settings among all instances (e.g. a counter of total instances, or a shared constant). 
 
 Accessing: Instance variables are accessed via object (e.g. dog1.name), class variables via class name or object (e.g. Dog.species or dog1.species). 
-[GeeksforGeeks](https://www.geeksforgeeks.org/python-oops-concepts/?utm_source=chatgpt.com)
 
 Changing class variable affects all instances (unless overridden). 
+
 [GeeksforGeeks](https://www.geeksforgeeks.org/python-oops-concepts/?utm_source=chatgpt.com)
+https://www.geeksforgeeks.org/python/python-oops-concepts
