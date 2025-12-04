@@ -14,7 +14,7 @@ Example Code (Python):
     @staticmethod
 
     def add(a, b):
-# ## # 
+
         return a + b
 
     @classmethod
