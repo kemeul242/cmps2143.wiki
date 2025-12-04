@@ -1,12 +1,12 @@
 # Classes and Objects
 
-**Definition:**
+**Definition:**\
 A Class is a blueprint or template that defines a set of attributes (data) and methods (behavior) for objects.  
 
-**Object (Instance):**
+**Object (Instance):**\
 A concrete instantiation of a class; it has its own identity, its own “state” (attribute values), and the behaviors defined by its class. 
 
-**Key Points / Features:**
+**Key Points / Features:**\
 Classes define structure (what data) and behavior (what operations). 
 
 Each object has its own copy of instance attributes, so different objects can have different states. 
@@ -36,12 +36,12 @@ https://www.geeksforgeeks.org/python/python-oops-concepts
 
 # Concept: Instance Variables, Class Variables (Member Variables)
 
-**Definition:**
+**Definition:**\
 Instance Variables: Attributes belonging to a specific object instance. Each object has its own copy. 
 
 Class Variables: Attributes defined at the class level, shared across all instances of the class. 
 
-**Key Points / Features:**
+**Key Points / Features:**\
 Instance variables let each object maintain its own state independently of others. 
 
 Class variables allow shared data or settings among all instances (e.g. a counter of total instances, or a shared constant). 
@@ -55,7 +55,7 @@ https://www.geeksforgeeks.org/python/python-oops-concepts
 
 # Concept: Methods, Static Methods and Variables
 
-**Definition:** 
+**Definition:**\
 Instance Methods: Functions defined in a class that operate on a particular instance (typically use self to access instance data).
 
 **Class Methods / Static Methods:**
