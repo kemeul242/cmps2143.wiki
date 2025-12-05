@@ -87,7 +87,7 @@ Constructor: A special method invoked when a new object is created; responsible 
 
 Destructor: A method (in languages that support it) invoked when an object is destroyed or goes out of scope — used to clean up resources, if necessary.
 
-**Key Points / Features:**\
+**Key Points / Features:**
 * In many languages (e.g. Python, Java, C++), the constructor lets you set up the initial state for new objects. 
 * Not all languages manage destruction the same — some rely on garbage collection; others (e.g. C++) provide destructors or require manual resource management. 
 * Proper use of constructors ensures objects are always initialized in a valid state.
@@ -118,7 +118,7 @@ The bundling of data (attributes) and the methods that operate on that data into
 **Definition:**
 A mechanism by which a class (subclass/derived class) can inherit properties (attributes and methods) from another class (superclass / base class), forming a class hierarchy. 
 
-**Key Points / Features:**\
+**Key Points / Features:**
 * Subclasses automatically gain access to attributes and methods of their superclass (unless restricted by language access rules). 
 * Supports code reuse — common functionality can be defined once in a base class, and specialized in subclasses. 
 * Enables “is-a” relationships — e.g. a Dog is an Animal, so a Dog class can inherit from Animal class. 
