@@ -32,7 +32,7 @@ print(dog1.name, dog1.age, dog1.species)  # Buddy 3 Canine
 print(dog2.name, dog2.age, dog2.species)  # Charlie 5 Canine
 ```
 
-https://www.geeksforgeeks.org/python/python-oops-concepts
+[Classes&Objects](https://www.w3schools.com/java/java_classes.asp)
 
 # Concept: Instance Variables, Class Variables (Member Variables)
 
@@ -51,7 +51,6 @@ Accessing: Instance variables are accessed via object (e.g. dog1.name), class va
 Changing class variable affects all instances (unless overridden).
  
 [GeeksforGeeks](https://www.geeksforgeeks.org/python-oops-concepts/?utm_source=chatgpt.com)
-https://www.geeksforgeeks.org/python/python-oops-concepts
 
 # Concept: Methods, Static Methods and Variables
 
@@ -109,8 +108,7 @@ class Person:
 
 p = Person("Alice", 30)
 ```
-
-https://www.geeksforgeeks.org/cpp/difference-between-constructor-and-destructor-in-c
+[Constructors and Destructors Information](https://www.geeksforgeeks.org/cpp/difference-between-constructor-and-destructor-in-c)
 
 # Concept: Encapsulation
 
@@ -123,3 +121,66 @@ Encapsulation helps hide internal state and implementation details from outside 
 Promotes data integrity and reduces unintended interference — internal representation can change without breaking external code as long as interface stays same. 
 
 Enables modular design — each class is a self‑contained unit with well‑defined responsibilities. 
+
+# Concept: Inheritance
+
+**Definition:**\
+A mechanism by which a class (subclass/derived class) can inherit properties (attributes and methods) from another class (superclass / base class), forming a class hierarchy. 
+
+**Key Points / Features:**\
+Subclasses automatically gain access to attributes and methods of their superclass (unless restricted by language access rules). 
+
+Supports code reuse — common functionality can be defined once in a base class, and specialized in subclasses. 
+
+Enables “is-a” relationships — e.g. a Dog is an Animal, so a Dog class can inherit from Animal class. 
+
+Subclass can override or extend behavior inherited from superclass (method overriding). 
+
+[Inheritance Information](https://stackify.com/oop-concept-inheritance)
+
+# Concept: Polymorphism
+
+**Definition:**\
+The ability for different classes to be treated through a common interface (e.g. a base class or interface), such that the same function or method call can behave differently depending on the actual type of object. 
+
+**Key Points / Features:**\
+Subtype (or interface‑based) polymorphism: a base class reference can refer to an object of any subclass; method calls on the base reference will dynamically dispatch to the correct subclass implementation at runtime. 
+
+Simplifies code — writing general code that works with the base type, but can operate on any subtype. 
+
+Enables flexible and extensible code: new subclasses can be added without changing code that works against base class/interface. 
+
+[Polymorphism INFO](https://www.cincom.com/blog/smalltalk/polymorphism-in-object-oriented-programming)
+
+# Method Overloading
+
+**Definition:**\
+Method overloading is the ability to define multiple methods with the same name but different parameter lists (different number or type of arguments). Most statically typed languages (Java, C++, C#) support it. Python simulates it differently.
+
+**Key Points / Features:**\
+Same method name, different signatures.
+Determined at compile time (in languages that support it).
+Python does not support true overloading but can emulate it using:
+* Default parameters
+* *args / **kwargs
+* functools.singledispatch
+
+**Example Code (Python):**
+```
+class Math:
+    def add(self, a, b=0, c=0):
+        return a + b + c
+
+m = Math()
+print(m.add(2, 3))      # 5
+print(m.add(1, 2, 3))   # 6
+```
+
+**Related Concepts / Links:**\
+* Polymorphism
+* Operator Overloading
+* Static Polymorphism
+
+**References / Resources:**\
+* Python Official Docs (functions, default args)
+* OOP Overloading Tutorials
