@@ -184,3 +184,181 @@ print(m.add(1, 2, 3))   # 6
 **References / Resources:**\
 * Python Official Docs (functions, default args)
 * OOP Overloading Tutorials
+
+# Operator Overloading
+
+**Definition:**\
+Operator overloading allows objects to define how built-in operators (+, -, ==, <, etc.) behave when applied to user-defined classes.
+
+**Key Points / Features:**\
+* Implemented via magic methods in Python (__add__, __sub__, …).
+* Enables intuitive object manipulation (e.g., Vector1 + Vector2).
+* Supports polymorphism by defining custom behavior for operators.
+
+**Example Code (Python):**
+```
+class Vector:
+    def __init__(self, x, y):
+        self.x, self.y = x, y
+
+    def __add__(self, other):
+        return Vector(self.x + other.x, self.y + other.y)
+
+v1 = Vector(1, 2)
+v2 = Vector(3, 4)
+v3 = v1 + v2
+print(v3.x, v3.y)   # 4 6
+```
+
+**Related Concepts / Links:**\
+Magic Methods
+Polymorphism
+Method Overloading
+
+**References / Resources:**\
+[Operator Overloading Info](https://www.geeksforgeeks.org/cpp/operator-overloading-cpp)
+
+# Overloading (General)
+
+**Definition:**\
+A broad term describing defining the same name for different operations based on context. Includes both method overloading and operator overloading.
+
+**Key Points / Features:**\
+* Same name, multiple meanings depending on input.
+* Compile-time polymorphism (static polymorphism).
+* Increases readability and flexibility.
+
+**Example Code:**\
+(Combines method & operator overloading principles)
+
+**Related Concepts:**\
+* Method Overloading
+* Operator Overloading
+
+[Overloading Info](https://en.cppreference.com/w/cpp/language/operators.html)
+
+# Multiple Inheritance
+
+**Definition:**\
+Multiple inheritance allows a class to inherit from more than one parent class.
+
+**Key Points / Features:**\
+* Python supports it fully.
+* Can lead to the diamond problem.
+* Python resolves conflicts using MRO (Method Resolution Order).
+
+**Example Code (Python):**
+```
+class A:
+    def greet(self): print("Hello from A")
+
+class B:
+    def greet(self): print("Hello from B")
+
+class C(A, B):
+    pass
+
+c = C()
+c.greet()      # Hello from A (MRO chooses A first)
+```
+
+**Related Concepts:**\
+* Mixins
+* MRO
+* Interfaces
+
+[Multiple Inheritance in C++](https://www.geeksforgeeks.org/cpp/multiple-inheritance-in-c)
+
+# Abstract Classes and Methods
+
+**Definition:**\
+Abstract classes are classes that cannot be instantiated and may contain abstract methods — methods that have declarations but no implementation.
+
+**Key Points / Features:**\
+* Enforced through abc.ABC in Python.
+* Provides a template for subclasses.
+* Forces subclasses to implement required behaviors.
+
+**Example Code (Python):**
+```
+from abc import ABC, abstractmethod
+
+class Animal(ABC):
+    @abstractmethod
+    def speak(self):
+        pass
+
+class Dog(Animal):
+    def speak(self):
+        print("Woof!")
+
+Dog().speak()
+```
+**Related Concepts:**\
+* Interfaces
+* Polymorphism
+* Inheritance
+
+[Abstract Class Info](https://www.geeksforgeeks.org/java/abstract-classes-in-java)
+
+# Interfaces
+**Definition:**\
+An interface defines a contract — a collection of method signatures that a class must implement. It contains no implementation (in classic OOP languages).
+
+**Key Points / Features:**\
+* Python uses abstract base classes to emulate interfaces.
+* Promotes decoupling and interchangeable components.
+* Supports “programming to an interface, not an implementation.”
+
+Example Code (Python):
+```
+from abc import ABC, abstractmethod
+
+class Speaker(ABC):
+    @abstractmethod
+    def speak(self):
+        pass
+```
+
+**Related Concepts:**\
+* Abstract Classes
+* Dependency Inversion
+* Polymorphism
+
+**References:**\
+Python abc Module Docs
+
+# Virtual Functions (V-Table and Dynamic Dispatch)
+
+**Definition:**\
+Virtual functions are methods meant to be overridden in subclasses. They enable dynamic dispatch — choosing the method implementation at runtime based on the object’s real type.
+
+**Key Points / Features:**\
+* Under the hood, many languages use a V-Table (Virtual Method Table).
+* Python uses a dynamic lookup system similar to V-Tables (but not identical).
+* Enables runtime polymorphism.
+* Overrides parent behavior safely and predictably.
+
+**Example Code (Python):**\
+```
+class Animal:
+    def speak(self):     # virtual method
+        print("Some sound")
+
+class Dog(Animal):
+    def speak(self):
+        print("Woof!")
+
+def make_sound(animal):
+    animal.speak()
+
+make_sound(Dog())   # Woof!
+```
+
+**Related Concepts:**\
+* Polymorphism
+* Inheritance
+* Dynamic Dispatch
+ 
+**References:**\
+[A Deep Dive into Virtual Functions](https://medium.com/@satyadirisala/demystifying-dynamic-dispatch-a-deep-dive-into-virtual-functions-vptr-and-vtable-9574c1ad9bed)
