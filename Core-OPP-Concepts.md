@@ -58,10 +58,10 @@ https://www.geeksforgeeks.org/python/python-oops-concepts
 **Definition:**\
 Instance Methods: Functions defined in a class that operate on a particular instance (typically use self to access instance data).
 
-**Class Methods / Static Methods:**
+**Class Methods / Static Methods:**\ 
 Methods that operate at class level (class methods) or independent of any particular instance (static methods), often used for utilities or functionality related to the class but not to any one object. 
 
-**Key Points / Features:** 
+**Key Points / Features:**\ 
 Instance methods can access both instance and class variables (via self and class name). 
 
 Static methods don’t take self or class as first argument; they cannot directly access instance or class data — useful for helper functions or utilities logically tied to the class. 
@@ -88,12 +88,12 @@ Class methods (in languages that support them) receive the class as first argume
 
 # Concept: Constructors and Destructors
 
-**Definition:**
+**Definition:**\
 Constructor: A special method invoked when a new object is created; responsible for initializing instance variables (setting initial state).
 
 Destructor: A method (in languages that support it) invoked when an object is destroyed or goes out of scope — used to clean up resources, if necessary.
 
-**Key Points / Features:** 
+**Key Points / Features:**\ 
 In many languages (e.g. Python, Java, C++), the constructor lets you set up the initial state for new objects. 
 
 Not all languages manage destruction the same — some rely on garbage collection; others (e.g. C++) provide destructors or require manual resource management. 
@@ -114,10 +114,10 @@ https://www.geeksforgeeks.org/cpp/difference-between-constructor-and-destructor-
 
 # Concept: Encapsulation
 
-**Definition**: 
+**Definition:**\
 The bundling of data (attributes) and the methods that operate on that data into a single unit (class), and restricting access to some of the object’s components. Often realized via access modifiers (like public, private, protected) or conventions. 
 
-**Key Points / Features:**
+**Key Points / Features:**\
 Encapsulation helps hide internal state and implementation details from outside code — external code interacts with objects only through a defined public interface (methods). 
 
 Promotes data integrity and reduces unintended interference — internal representation can change without breaking external code as long as interface stays same. 
