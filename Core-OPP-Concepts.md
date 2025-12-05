@@ -333,13 +333,13 @@ Python abc Module Docs
 **Definition:**\
 Virtual functions are methods meant to be overridden in subclasses. They enable dynamic dispatch — choosing the method implementation at runtime based on the object’s real type.
 
-**Key Points / Features:**\
+**Key Points / Features:**
 * Under the hood, many languages use a V-Table (Virtual Method Table).
 * Python uses a dynamic lookup system similar to V-Tables (but not identical).
 * Enables runtime polymorphism.
 * Overrides parent behavior safely and predictably.
 
-**Example Code (Python):**\
+**Example Code (Python):**
 ```
 class Animal:
     def speak(self):     # virtual method
@@ -355,10 +355,10 @@ def make_sound(animal):
 make_sound(Dog())   # Woof!
 ```
 
-**Related Concepts:**\
+**Related Concepts:**
 * Polymorphism
 * Inheritance
 * Dynamic Dispatch
  
-**References:**\
+**References:**
 [A Deep Dive into Virtual Functions](https://medium.com/@satyadirisala/demystifying-dynamic-dispatch-a-deep-dive-into-virtual-functions-vptr-and-vtable-9574c1ad9bed)
