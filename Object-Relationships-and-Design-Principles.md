@@ -78,6 +78,8 @@ c = Car()   # engine belongs only to this car
 
 **Related Concepts:** Aggregation
 
+[Object Relation](https://www.geeksforgeeks.org/java/association-composition-aggregation-java)
+
 # Composition vs Aggregation
 
 **Definition:**
@@ -91,6 +93,7 @@ Composition: strong ownership
 * Aggregation is optional; composition is required.
 
 **Related Concepts:** Association
+[CompvsAggre](https://www.tutorialspoint.com/difference-between-composition-and-aggregation)
 
 # Delegation
 
@@ -116,6 +119,8 @@ class Document:
         self.printer.print_text(text)  # delegation
 ```
 **Related Concepts:** Composition, Mixins
+
+[Delegation Info](https://en.wikipedia.org/wiki/Delegation_(object-oriented_programming)
 
 # Cohesion and Coupling
 
@@ -143,6 +148,8 @@ Coupling refers to how dependent one module/class is on another.
 High Cohesion + Low Coupling = Good OOP Design
 
 **Related Concepts:** SOLID Principles
+
+[Coupling&Cohesion](https://www.geeksforgeeks.org/software-engineering/software-engineering-differences-between-coupling-and-cohesion)
 
 # Encapsulation vs Information Hiding
 
@@ -176,6 +183,8 @@ class BankAccount:
 ```
 
 **Related Concepts:** Access Modifiers
+
+[Encapsulation vs Information Hiding](https://www.baeldung.com/java-information-hiding-vs-encapsulation)
 
 # Separation of Concerns (SoC)
 
