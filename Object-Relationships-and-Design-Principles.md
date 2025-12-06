@@ -93,6 +93,7 @@ Composition: strong ownership
 * Aggregation is optional; composition is required.
 
 **Related Concepts:** Association
+
 [CompvsAggre](https://www.tutorialspoint.com/difference-between-composition-and-aggregation)
 
 # Delegation
