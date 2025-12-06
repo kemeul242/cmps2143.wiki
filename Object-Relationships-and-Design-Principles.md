@@ -25,7 +25,7 @@ t = Teacher("Mr. Smith")
 s = Student("Alice", t)
 ```
 
-**Related Concepts: Aggregation, Composition**
+**Related Concepts:** Aggregation, Composition
 
 ## Concept Name: Aggregation
 
@@ -51,7 +51,7 @@ books = [Book("1984"), Book("Dune")]
 lib = Library(books)
 ```
 
-**Related Concepts:**Composition and Association
+**Related Concepts:** Composition and Association
 
 ## Concept Name: Composition
 
