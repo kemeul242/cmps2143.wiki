@@ -1,1 +1,1 @@
-Hello
+**Hello, and enjoy the wiki**
