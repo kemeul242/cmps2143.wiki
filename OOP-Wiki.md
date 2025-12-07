@@ -1,1 +1,0 @@
-Welcome to my Wiki for my Object Oriented Programming Class!
