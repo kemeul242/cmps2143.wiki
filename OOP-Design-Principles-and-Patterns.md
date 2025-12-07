@@ -89,6 +89,8 @@ class Rectangle(Shape):
 * Polymorphism
 * Abstraction
 
+[Open-Closed Principle Info](https://stackify.com/solid-design-open-closed-principle)
+
 # Liskov Substitution Principle (LSP)
  
 **Definition:**
@@ -107,10 +109,12 @@ class Bird:
 class Sparrow(Bird):
     pass  # valid substitution
 ```
+
 **Related Concepts:**
 * Inheritance
 * Polymorphism
 
+[Liskov Substitution Principle Info](https://en.wikipedia.org/wiki/Liskov_substitution_principle)
 # Interface Segregation Principle (ISP)
 
 **Definition: **
@@ -132,6 +136,8 @@ class Scanner:
 **Related Concepts:**
 * Encapsulation
 * Responsibility Segregation
+
+[Interface Segregation Principle Info](https://stackify.com/interface-segregation-principle)
 
 # Dependency Inversion Principle (DIP)
 
@@ -162,6 +168,8 @@ class UserService:
 * Inversion of Control
 * Dependency Injection
 
+[Dependency Inversion Principle](https://en.wikipedia.org/wiki/Dependency_inversion_principle)
+
 # Design Patterns (Creational, Structural, Behavioral)
 
 **Definition:**
@@ -171,3 +179,157 @@ Reusable templates solving common software design problems.
 * Encapsulate best practices.
 * Improve system structure and scalability.
 * Divided into 3 major categories.
+
+[Intro to Pattern Design](https://www.geeksforgeeks.org/system-design/introduction-to-pattern-designing)
+
+# Creational Patterns
+
+**Definition:**
+Patterns dealing with object creation mechanisms.
+
+**Key Examples:**
+* Singleton
+* Factory Method
+* Abstract Factory
+* Builder
+* Prototype
+
+**Example Code (Factory Method):**
+```
+class Animal:
+    def speak(self):...
+
+class Dog(Animal):
+    def speak(self):
+        return "Woof!"
+
+class AnimalFactory:
+    @staticmethod
+    def create(name):
+        if name == "dog":
+            return Dog()
+```
+
+[Creational Design Patterns Info](https://www.geeksforgeeks.org/system-design/creational-design-pattern)
+
+# Structural Patterns
+
+**Definition:**
+Patterns focused on object composition and organization.
+
+**Key Examples:**
+* Adapter
+* Composite
+* Decorator
+* Facade
+* Proxy
+
+**Example Code (Adapter):**
+```
+class EuropeanOutlet:
+    def voltage(self):
+        return 230
+
+class USAdapter:
+    def __init__(self, outlet):
+        self.outlet = outlet
+    def voltage(self):
+        return 120
+```
+
+[Struct Patterns Info](https://www.geeksforgeeks.org/system-design/structural-design-patterns)
+
+# Behavioral Patterns
+
+**Definition:**
+Patterns that manage communication between objects.
+
+**Key Examples:**
+* Strategy
+* State
+* Observer
+* Command
+* Chain of Responsibility
+
+**Example Code (Strategy): **
+```
+class Strategy:
+    def execute(self): ...
+
+class Add(Strategy):
+    def execute(self, a, b):
+        return a + b
+```
+
+[Behavioral Patterns Info](https://www.geeksforgeeks.org/system-design/behavioral-design-patterns)
+
+# Service-Oriented Architecture (SOA)
+
+**Definition:**
+A software architecture style where services communicate over a network to perform tasks.
+
+**Key Points / Feature:**
+* Loose coupling between services.
+* Language-agnostic communication.
+* Precursor to microservices.
+
+**Example:**
+* Web services (REST, SOAP).
+
+**Related Concepts:**
+* API Design
+* Microservices
+
+[SO Architecture Info](https://aws.amazon.com/what-is/service-oriented-architecture)
+
+# Metaprogramming and Reflection
+
+**Definition:**
+A technique where code can modify, inspect, or generate other code at runtime.
+
+**Key Points / Features:**
+* Essential for ORMs and frameworks.
+* Python enables this through introspection.
+* Uses functions like getattr(), dir().
+
+**Example Code:**
+```
+class A:
+    def hello(self):
+        print("Hello")
+
+obj = A()
+method = getattr(obj, "hello")
+method()
+```
+
+[MetaProg & Reflect Info](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2024/p3435r0.html)
+
+# Aspect-Oriented Programming (AOP)
+
+**Definition:**
+A programming paradigm that separates cross-cutting concerns from business logic.
+
+**Key Points / Features:**
+* Used to implement logging, security, caching.
+* Python achieves AOP through decorators.
+
+**Example Code:**
+```
+def log(func):
+    def wrapper(*args, **kwargs):
+        print("Calling:", func.__name__)
+        return func(*args, **kwargs)
+    return wrapper
+
+@log
+def greet():
+    print("Hello!")
+```
+
+**Related Concepts:**
+* Separation of Concerns
+* Decorators
+
+[AOP Info](https://docs.spring.io/spring-framework/reference/core/aop.html)
+
