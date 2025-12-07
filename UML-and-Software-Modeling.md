@@ -57,6 +57,8 @@ Models interactions between objects over time.
 * Messages
 * Activations
 
+[Sequence Diagrams Info](https://www.geeksforgeeks.org/system-design/unified-modeling-language-uml-sequence-diagrams)
+
 # State Diagrams
 
 **Definition:**
@@ -66,4 +68,4 @@ Represents object lifecycle and transitions between states.
 * Events trigger transitions.
 * Shows behavior of reactive systems.
 
-[Sequence Diagrams Info](https://www.geeksforgeeks.org/system-design/unified-modeling-language-uml-sequence-diagrams)
+[State Diagrams Info](https://www.geeksforgeeks.org/system-design/unified-modeling-language-uml-state-diagrams)
