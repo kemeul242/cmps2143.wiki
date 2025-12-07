@@ -37,13 +37,13 @@ Graphical model showing classes, attributes, methods, and relationships.
 
 **Example (Text UML):**
 
-+------------------+
-|     Animal       |
-+------------------+
-| - name: String   |
-+------------------+
-| + speak(): void  |
-+------------------+
++------------------+\
+|     Animal       |\
++------------------+\
+| - name: String   |\
++------------------+\
+| + speak(): void  |\
++------------------+\
 
 [UML Class Diagrams Info](https://www.geeksforgeeks.org/system-design/unified-modeling-language-uml-class-diagrams)
 
