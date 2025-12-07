@@ -1,4 +1,5 @@
-Welcome to the cmps2143 wiki!
+## Welcome to my Wiki for my Object Oriented Programming Class!
+### Created by Kemuel Hepburn
 
 # Core OOP Concepts
  * Classes and Objects
